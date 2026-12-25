@@ -75,6 +75,62 @@ The system allows users to switch electrical appliances ON and OFF through a sma
 - Motion-based automatic lighting.
 - Support for additional appliances.
 
+
+## 🚀 How to Use This Project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Hari9085/IoT-Based-Smart-Home-Automation-System-Using-ESP8266.git
+```
+
+### 2. Configure Arduino IDE
+
+- Install Arduino IDE.
+- Install the ESP8266 board package.
+- Install the SinricPro library.
+
+### 3. Configure Sinric Pro
+
+- Create a Sinric Pro account.
+- Create two Switch devices.
+- Obtain your App Key and App Secret.
+- Copy both Device IDs.
+
+### 4. Configure Credentials
+
+Create a `secrets.h` file in the Arduino sketch folder.
+
+Add your own Wi-Fi credentials and Sinric Pro credentials.
+
+### 5. Update Device IDs
+
+Replace the example device IDs in the Arduino sketch with your own Sinric Pro Device IDs.
+
+### 6. Connect Hardware
+
+Connect the ESP8266 NodeMCU to the 2-channel relay module according to the circuit diagram.
+
+### 7. Upload the Program
+
+- Connect ESP8266 to your computer.
+- Select the appropriate board and COM port.
+- Upload the Arduino sketch.
+
+### 8. Test the System
+
+Open the Sinric Pro application and test both switches.
+
+You can control the connected appliances remotely using the supported app or configured voice assistant integration.
+
+### ⚠️ Important Notes
+
+- Use your own Wi-Fi and Sinric Pro credentials.
+- Never share your App Secret or Wi-Fi password.
+- Check relay voltage and logic compatibility.
+- Test with low-voltage loads before using household AC appliances.
+- Mains electrical connections should be handled by a qualified electrician.
+
 ## 👨‍💻 Author
 
 **Harish**
