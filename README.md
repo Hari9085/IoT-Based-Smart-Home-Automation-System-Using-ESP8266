@@ -1,4 +1,5 @@
-<img width="619" height="270" alt="image" src="https://github.com/user-attachments/assets/04f9d244-0f0e-4f18-ae07-a0139a54438e" /><img width="619" height="270" alt="image" src="https://github.com/user-attachments/assets/03731963-384e-418f-b84d-c00f40070f08" /># 🏠 IoT-Based Smart Home Automation System Using ESP8266 and Sinric Pro
+<img width="619" height="270" alt="image" src="https://github.com/user-attachments/assets/04f9d244-0f0e-4f18-ae07-a0139a54438e" />
+# 🏠 IoT-Based Smart Home Automation System Using ESP8266 and Sinric Pro
 
 ![IoT](https://img.shields.io/badge/IoT-Smart%20Home-blue)
 ![Platform](https://img.shields.io/badge/Platform-ESP8266-orange)
@@ -45,38 +46,6 @@ The system allows users to switch electrical appliances ON and OFF through a sma
 | D2 (GPIO4) | IN2 |
 | GND | GND |
 | VIN / suitable supply | VCC (as supported by module) |
-
-
-
-Circuit Diagram
-flowchart LR
-    subgraph ESP8266["ESP8266 NodeMCU"]
-        D1["D1 - GPIO5"]
-        D2["D2 - GPIO4"]
-        GND1["GND"]
-    end
-
-    subgraph Relay["2-Channel Relay Module"]
-        IN1["IN1"]
-        IN2["IN2"]
-        VCC["VCC - 5V"]
-        GND2["GND"]
-        R1["Relay 1"]
-        R2["Relay 2"]
-    end
-
-    PSU["External regulated 5V supply"]
-
-    D1 --> IN1
-    D2 --> IN2
-    GND1 --- GND2
-    PSU --> VCC
-    IN1 --> R1
-    IN2 --> R2
-
-    R1 --> L1["Light 1"]
-    R2 --> L2["Light 2"]
-
 
 ## ⚙️ Working Principle
 
