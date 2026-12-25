@@ -1,5 +1,7 @@
 <img width="619" height="270" alt="image" src="https://github.com/user-attachments/assets/04f9d244-0f0e-4f18-ae07-a0139a54438e" />
-# 🏠 IoT-Based Smart Home Automation System Using ESP8266 and Sinric Pro
+
+
+##🏠 IoT-Based Smart Home Automation System Using ESP8266 and Sinric Pro
 
 ![IoT](https://img.shields.io/badge/IoT-Smart%20Home-blue)
 ![Platform](https://img.shields.io/badge/Platform-ESP8266-orange)
